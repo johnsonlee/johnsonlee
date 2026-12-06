@@ -5,6 +5,7 @@
 - 📝　My personal blog: https://johnsonlee.io
 - Ⓜ️　My Medium Profile: https://medium.com/@johnson.lee
 - 🔭　I’m currently working on serveral open-source project
+  - [johnsonlee/autopilot](https://github.com/johnsonlee/autopilot) - Turn user intent into deliverable outcomes without a human in the loop
   - [johnsonlee/graphite](https://github.com/johnsonlee/graphite) - Structured codebase context for LLMs
   - [johnsonlee/GraphFold](https://github.com/johnsonlee/graphFold) - A graph-guided program folding engine
   - [johnsonlee/claude-context-inspector](https://github.com/johnsonlee/claude-context-inspector) - A local web UI for inspecting what's actually inside Claude Code's context window — conversation content, agent thinking process, tool call decisions, and compaction summaries
